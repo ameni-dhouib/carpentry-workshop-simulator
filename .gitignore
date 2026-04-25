@@ -1,0 +1,54 @@
+# === Unity régénérables ===
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Mm]emoryCaptures/
+[Uu]serSettings/
+
+# === Dossiers lourds exclus du repo (partagés via Drive) ===
+Assets/my ressources/
+Assets/my ressources.meta
+Assets/Adobe/
+Assets/Adobe.meta
+Assets/_Recovery/
+Assets/_Recovery.meta
+Assets/TextMesh Pro/Examples & Extras/
+Assets/TextMesh Pro/Examples & Extras.meta
+Assets/Urban American Assets/
+Assets/Urban American Assets.meta
+Assets/TutorialInfo/
+Assets/TutorialInfo.meta
+
+# === IDE & outils ===
+.vs/
+.vscode/
+.idea/
+.claude/
+*.csproj
+*.sln
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.unityproj
+*.unitypackage
+*.apk
+*.aab
+
+# === OS ===
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# === Crashes Unity ===
+sysinfo.txt
+crashlytics-build.properties
+
+# === Backup files ===
+*.bak
+*.backup
